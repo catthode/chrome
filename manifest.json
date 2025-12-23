@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Catthode",
+  "description": "From CRT to OLED. Bringing warmth back to a world of cold themes.",
+  "theme": {
+    "colors": {
+      "frame": [0, 0, 0],
+      "frame_inactive": [20, 20, 20],
+      "frame_incognito": [0, 0, 0],
+      "frame_incognito_inactive": [20, 20, 20],
+      "toolbar": [0, 0, 0],
+      "tab_text": [255, 158, 59],
+      "tab_background_text": [179, 179, 179],
+      "bookmark_text": [250, 226, 200],
+      "ntp_background": [0, 0, 0],
+      "ntp_text": [255, 255, 255],
+      "ntp_header": [20, 20, 20],
+      "button_background": [0, 0, 0],
+      "control_background": [20, 20, 20],
+      "omnibox_background": [20, 20, 20],
+      "omnibox_text": [250, 226, 200]
+    }
+  }
+}
